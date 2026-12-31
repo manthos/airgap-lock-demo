@@ -1,0 +1,4 @@
+# Destinations this command tries to reach when it runs offline.
+# Written by airgap-lock; `airgap-lock update` rewrites it and drops comments.
+# host:port is TCP, host:port/udp is UDP. Wildcards work: *.example.com:443
+# "lookup only" means the name was looked up but never contacted.

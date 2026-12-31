@@ -1,0 +1,11 @@
+name: airgap-lock
+on: [push, pull_request]
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install pytest
+      - uses: manthos/airgap-lock@v0.1.1
+        with:
+          run: pytest -q
